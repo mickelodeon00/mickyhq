@@ -1,11 +1,18 @@
 {
-  "extends": "@repo/typescript-config/nextjs.json",
+  "extends": "@hq/typescript-config/nextjs.json",
   "compilerOptions": {
+    "paths": {
+      "@payload-config": ["./payload.config.ts"],
+      "@/*": ["./*"],
+      "@hq/ui": ["../../packages/ui/src/*"],
+      "@hq/db": ["../../packages/db/src/index.ts"]
+    },
     "plugins": [
       {
         "name": "next"
       }
     ],
+    "noUncheckedSideEffectImports": false,
     "strictNullChecks": true
   },
   "include": [

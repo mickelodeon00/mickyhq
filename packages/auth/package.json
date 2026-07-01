@@ -1,0 +1,21 @@
+{
+  "name": "@hq/auth",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "auth:generate": "dotenv -e ../../apps/web/.env.local -- pnpm dlx @better-auth/cli generate --config ./src/server.ts --output ../db/src/schema/auth.ts"
+  },
+  "exports": {
+    "./server": "./src/server.ts",
+    "./client": "./src/client.ts"
+  },
+  "dependencies": {
+    "@hq/db": "workspace:^",
+    "@hq/typescript-config": "workspace:^",
+    "better-auth": "^1.6.18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,8 +1,13 @@
 {
-  "name": "@repo/typescript-config",
+  "name": "@hq/typescript-config",
   "version": "0.0.0",
   "private": true,
   "license": "MIT",
+  "exports": {
+    "./nextjs.json": "./nextjs.json",
+    "./base.json": "./base.json",
+    "./react-library.json": "./react-library.json"
+  },
   "publishConfig": {
     "access": "public"
   }
